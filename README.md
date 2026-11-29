@@ -1,5 +1,11 @@
 # melipayamak Visual Basic (VB.net)
 
+![.NET](https://img.shields.io/badge/Standard-2.1-512BD4?logo=dotnet&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Status](https://img.shields.io/badge/Status-Stable-brightgreen)
+![NuGet](https://img.shields.io/nuget/v/melipayamak)
+![NuGet Downloads](https://img.shields.io/nuget/dt/melipayamak)
+
 ### معرفی وب سرویس ملی پیامک
 ملی پیامک یک وب سرویس کامل برای ارسال و دریافت پیامک و پیامک صوتی و مدیریت کامل خدمات دیگر است که براحتی میتوانید از آن استفاده کنید.
 
